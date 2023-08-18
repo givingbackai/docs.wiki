@@ -9,6 +9,18 @@
 
 ## API Documentation
 
+## Authorization 
+
+- First-time users can begin by registering themselves in the Developer Portal to access the API.
+![image](https://github.com/ai-givingback/gbosn_blogs/assets/43303294/ee742cf0-5cb5-4454-8b65-2edeb41b4f5d)
+
+- Expand `/signup` API and hit `Try it Out` Button:
+![image](https://github.com/ai-givingback/gbosn_blogs/assets/43303294/2ca11cd9-37e1-40b3-89ed-cb6f63a1e3bf)
+
+- The form expands as following:
+![image](https://github.com/ai-givingback/gbosn_blogs/assets/43303294/d29d6437-c7d6-4388-afb5-08b1e6c80d8f)
+
+
 ### Nepali DateTime API
 
 - Problem Statement:
