@@ -22,29 +22,28 @@
     GIVINGBACK_API_URL=https://www.api_url_goes_here.xyz
     ```
 - Create a new file - `script.js`. This is where you're making API calls from.
-    ```js
-    // filename: script.js
-    // description: make request to GivingbackAI API from a js program.
+```js
+// filename: script.js
+// description: make request to GivingbackAI API from a js program.
 
-    require('dotenv').config();
-    const givingbackaiAuthToken = process.env.GIVINGBACKAI_AUTH_TOKEN;
-    const givingbackaiApiUrl = process.env.GIVINGBACKAI__API_URL;
 
-    fetch(`${givingbackaiApiUrl}/imports`, {
-        method: 'GET',
-        headers: {
-            'Authorization': `Bearer ${givingbackaiAuthToken}`
-        }
+require('dotenv').config();
+const givingbackaiAuthToken = process.env.GIVINGBACKAI_AUTH_TOKEN;
+const givingbackaiApiUrl = process.env.GIVINGBACKAI__API_URL;
+
+fetch(`${givingbackaiApiUrl}/api/imports?limit=10&offset=0`, {
+    method: 'GET',
+    headers: {
+        'Authorization': `Bearer ${givingbackaiAuthToken}`
+    }
+})
+    .then(response => {
+        // Handle the response
     })
-        .then(response => {
-            // Handle the response
-            console.log(response); // see console
-        })
-        .catch(error => {
-            // Handle errors
-        });
-    ```
-
+    .catch(error => {
+        // Handle errors
+    });
+```
 - Run this script
   ```sh
   $ node script.js
